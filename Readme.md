@@ -6,7 +6,7 @@ PassItOn is an AI-powered university resource-sharing platform designed to help 
 ## Live Website
 Visit the deployed website here:
 
-https://hiba22saeed-commits.github.io/PassItOn---an-ai-powered-resource-sharing-platform-/
+ https://hiba22saeed-commits.github.io/PassItOn/
 
 ## Technologies Used
 - HTML5
