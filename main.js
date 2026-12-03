@@ -8,7 +8,7 @@ const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new T
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(DB))}catch(e){}};
 const tm=t=>new Date(t).toLocaleString([], {dateStyle:'short',timeStyle:'short'});
 const usr=id=>DB.users.find(u=>u.id==id)||{name:'Unknown user'};
-const avg=r=>r.rev.length?r.rev.reduce((a,x)=>a+x[1],0)/r.rev.length:0;
+const avg=r=>r.rev.length?r.rev.reduce((a,x)=>a+x[1],0)/r.rev.length:0;  
 const vis=r=>!r.hid;
 const nt=(u,tx)=>DB.nt.unshift({u,tx,rd:0,ts:Date.now()});
 const ntA=tx=>DB.users.filter(u=>u.role==='admin').forEach(u=>nt(u.id,tx));
