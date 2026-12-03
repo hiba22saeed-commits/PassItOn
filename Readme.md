@@ -19,7 +19,7 @@ Follow these simple steps to run PassItOn on your computer:
 
 1. Clone this repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/hiba22saeed-commits/PassItOn
    ```
 2. Open the downloaded project folder.
 3. Locate the `index.html` file.
